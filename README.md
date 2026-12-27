@@ -19,3 +19,4 @@ pour montrer les étapes de construction du site (les dates des commits sont cel
 4. dépôt à l'Opéra et simulateur d'estimation, 5. déploiement Netlify.
 
 Historique: site initial, page d’accueil et présentationde l’offre.
+Design prototype : sections à propos, serviceset tarifs.
