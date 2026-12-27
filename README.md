@@ -22,3 +22,4 @@ Historique: site initial, page d’accueil et présentationde l’offre.
 Design prototype : sections à propos, serviceset tarifs.
 Boutons de devis reliés au formulaire Tally.
 Dépôt à l’Opéra et simulateur de prix corrigé.
+Déploiement Netlify automatique depuis la branchemain.
