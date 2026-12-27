@@ -17,3 +17,5 @@ Historique reconstruit honnêtement le 27 décembre 2026 à partir du fichier fi
 pour montrer les étapes de construction du site (les dates des commits sont celles de la reconstruction) :
 1. site initial, 2. design fidèle au prototype, 3. boutons devis Tally,
 4. dépôt à l'Opéra et simulateur d'estimation, 5. déploiement Netlify.
+
+Historique: site initial, page d’accueil et présentationde l’offre.
