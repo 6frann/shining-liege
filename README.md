@@ -20,3 +20,4 @@ pour montrer les étapes de construction du site (les dates des commits sont cel
 
 Historique: site initial, page d’accueil et présentationde l’offre.
 Design prototype : sections à propos, serviceset tarifs.
+Boutons de devis reliés au formulaire Tally.
